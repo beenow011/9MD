@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>9MDelivery — Tracking</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <!-- stylized drone / package icon -->
+          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="8" width="18" height="8" rx="1.5" stroke="currentColor" stroke-width="0.9" />
+            <path d="M3 8L12 3L21 8" stroke="currentColor" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="7" cy="20" r="1.6" fill="currentColor" />
+            <circle cx="17" cy="20" r="1.6" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="title">
+          <h1>9MDelivery</h1>
+          <p class="tagline">Delivering love, one parcel at a time 💌</p>
+        </div>
+      </div>
+      <div class="customer">Customer: <span>Raks Lover Boy</span></div>
+    </header>
+
+    <section class="tracker-card">
+      <div class="status-meta">
+        <div class="status-title">Current Status</div>
+        <div id="statusLabel" class="status-label">Package Received</div>
+      </div>
+
+      <div class="tracker">
+        <div class="progress-bg">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+        <div class="stages">
+          <div class="stage" data-stage="0">
+            <div class="dot"></div>
+            <div class="label">Package Received</div>
+          </div>
+          <div class="stage" data-stage="1">
+            <div class="dot"></div>
+            <div class="label">Yet to Ship</div>
+          </div>
+          <div class="stage" data-stage="2">
+            <div class="dot"></div>
+            <div class="label">Out for Delivery</div>
+          </div>
+          <div class="stage" data-stage="3">
+            <div class="dot"></div>
+            <div class="label">Delivered</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button id="prevBtn" class="btn">◀ Prev</button>
+        <button id="demoBtn" class="btn primary">Demo Auto-Play ▶</button>
+        <button id="nextBtn" class="btn">Next ▶</button>
+      </div>
+      <p class="hint">This demo auto-animates through the delivery stages. You can pause/resume using the Demo button or step manually.</p>
+    </section>
+
+    <footer class="footer">
+      <div>© <strong>9MDelivery</strong> — made with neon vibes</div>
+      <div class="credits">Status demo — auto loop every 3s</div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
